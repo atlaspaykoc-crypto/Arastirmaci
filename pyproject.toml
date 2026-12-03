@@ -1,0 +1,16 @@
+[project]
+name = "arastirmaci"
+version = "1.0.0"
+description = "Araştırmacı — çok kaynaklı doğrulama, bilgi hazinesi ve Google Drive yükleme"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "aiohttp>=3.10",
+  "python-dotenv>=1.0",
+]
+
+[project.scripts]
+arastirmaci = "arastirmaci.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["arastirmaci*"]
